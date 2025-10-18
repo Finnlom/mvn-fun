@@ -2,3 +2,17 @@
 /.idea/
 /.project
 .classpath
+# Maven build output
+/target/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.iml
+
+# Maven local project config (nicht nötig für Abgabe)
+.mvn/
+
+# OS
+.DS_Store
+Thumbs.db
