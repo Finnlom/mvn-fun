@@ -1,0 +1,7 @@
+[INFO ] 2025-12-02 18:40:36.119 [mvn.jdbc.application.Application.main()] database - Hello Database!
+[FATAL] 2025-12-02 18:40:36.124 [mvn.jdbc.application.Application.main()] database - log-message at level: fatal
+[ERROR] 2025-12-02 18:40:36.125 [mvn.jdbc.application.Application.main()] database - log-message at level: error
+[WARN ] 2025-12-02 18:40:36.125 [mvn.jdbc.application.Application.main()] database - log-message at level: warning
+[DEBUG] 2025-12-02 18:40:36.126 [mvn.jdbc.application.Application.main()] database - log-message at level: debug
+[TRACE] 2025-12-02 18:40:36.126 [mvn.jdbc.application.Application.main()] database - log-message at level: trace
+[INFO ] 2025-12-02 18:40:36.135 [mvn.jdbc.application.Application.main()] database - Database built with attributes: Database(db_url=jdbc:h2:mem:freerider, db_user=sa, db_password=)

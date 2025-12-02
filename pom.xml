@@ -4,14 +4,15 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>de.factorizer</groupId>
-  <artifactId>factorizer</artifactId>
-  <version>RELEASE-1.0.0</version>
+  <groupId>mvn.jdbc</groupId>
+  <artifactId>mvn-jdbc</artifactId>
+  <version>1.0-SNAPSHOT</version>
   <name>factorizer</name>
   <url>http://www.example.com</url>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <exec.mainClass>mvn.jdbc.application.Application</exec.mainClass>
     <maven.compiler.release>21</maven.compiler.release>
   </properties>
 
@@ -47,6 +48,31 @@
       <artifactId>junit-jupiter-engine</artifactId>
       <scope>test</scope>
     </dependency>
+    <!-- Embedded DB H2 -->
+    <dependency>
+        <groupId>com.h2database</groupId>
+        <artifactId>h2</artifactId>
+        <version>2.4.240</version>
+        <scope>runtime</scope>
+    </dependency>
+    <!-- Lombok -->
+    <dependency>
+        <groupId>org.projectlombok</groupId>
+        <artifactId>lombok</artifactId>
+        <version>1.18.42</version>
+        <scope>provided</scope>
+    </dependency>
+    <!-- log4j -->
+    <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-api</artifactId>
+        <version>2.25.2</version>
+    </dependency>
+    <dependency>
+        <groupId>org.apache.logging.log4j</groupId>
+        <artifactId>log4j-core</artifactId>
+        <version>2.25.2</version>
+    </dependency>
   </dependencies>
 
   <build>
@@ -76,7 +102,7 @@
         <configuration>
           <archive>
             <manifest>
-              <mainClass>de.factorizer.App</mainClass>
+              <mainClass>mvn.jdbc.application.Application</mainClass>
             </manifest>
           </archive>
         </configuration>
